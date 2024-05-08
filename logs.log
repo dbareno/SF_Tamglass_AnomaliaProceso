@@ -109705,3 +109705,486 @@ A value is trying to be set on a copy of a slice from a DataFrame
 See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
   new_prediction['Anomaly'][0] = 0
 
+2024-05-08 15:20:17,800:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-08 15:20:17,801:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-08 15:20:17,801:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-08 15:20:17,801:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-08 15:20:22,373:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:22,490:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:22,504:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:22,647:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:22,704:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:22,704:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:22,704:INFO:Initializing load_model()
+2024-05-08 15:20:22,704:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_36, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:22,721:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:23,989:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:24,109:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:24,146:INFO:Initializing predict_model()
+2024-05-08 15:20:24,146:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0DC00>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 36',
+                                             'RECIPE TEMPERATURE ZONE 36'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:24,147:INFO:Set up data.
+2024-05-08 15:20:24,158:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:24,166:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:24,169:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:24,170:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:24,226:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:24,238:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,325:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,375:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,375:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:24,375:INFO:Initializing load_model()
+2024-05-08 15:20:24,375:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_37, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:24,375:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:24,375:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:24,384:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:24,411:INFO:Initializing predict_model()
+2024-05-08 15:20:24,412:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0C6D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 37',
+                                             'RECIPE TEMPERATURE ZONE 37'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:24,412:INFO:Set up data.
+2024-05-08 15:20:24,416:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:24,421:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:24,424:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:24,424:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:24,453:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:24,467:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,574:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,656:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,656:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:24,656:INFO:Initializing load_model()
+2024-05-08 15:20:24,656:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_38, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:24,656:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:24,656:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:24,671:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:24,679:INFO:Initializing predict_model()
+2024-05-08 15:20:24,680:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0C8B0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 38',
+                                             'RECIPE TEMPERATURE ZONE 38'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:24,680:INFO:Set up data.
+2024-05-08 15:20:24,684:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:24,691:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:24,693:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:24,694:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:24,747:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:24,769:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,818:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,856:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:24,856:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:24,857:INFO:Initializing load_model()
+2024-05-08 15:20:24,857:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_39, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:24,872:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:24,976:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,087:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:25,090:INFO:Initializing predict_model()
+2024-05-08 15:20:25,090:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0CBE0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 39',
+                                             'RECIPE TEMPERATURE ZONE 39'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:25,090:INFO:Set up data.
+2024-05-08 15:20:25,090:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,102:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,105:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:25,106:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:25,155:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:25,171:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,239:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,314:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,315:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:25,315:INFO:Initializing load_model()
+2024-05-08 15:20:25,315:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_40, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:25,317:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,336:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,336:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:25,341:INFO:Initializing predict_model()
+2024-05-08 15:20:25,341:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC1DC9600>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 40',
+                                             'RECIPE TEMPERATURE ZONE 40'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:25,341:INFO:Set up data.
+2024-05-08 15:20:25,341:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,352:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,352:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:25,352:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:25,429:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:25,448:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,543:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,617:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,618:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:25,618:INFO:Initializing load_model()
+2024-05-08 15:20:25,618:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_41, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:25,620:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,625:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,652:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:25,652:INFO:Initializing predict_model()
+2024-05-08 15:20:25,652:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0C9D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 41',
+                                             'RECIPE TEMPERATURE ZONE 41'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:25,652:INFO:Set up data.
+2024-05-08 15:20:25,652:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,668:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,668:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:25,668:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:25,715:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:25,746:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,809:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,875:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:25,876:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:25,876:INFO:Initializing load_model()
+2024-05-08 15:20:25,876:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_42, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:25,878:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,882:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:25,883:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:25,890:INFO:Initializing predict_model()
+2024-05-08 15:20:25,890:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0D0F0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 42',
+                                             'RECIPE TEMPERATURE ZONE 42'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:25,890:INFO:Set up data.
+2024-05-08 15:20:25,894:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,897:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:25,899:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:25,899:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
+2024-05-08 15:20:25,950:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\conect_sql.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-08 15:20:25,968:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:26,021:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:26,069:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\load_anomaly.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-08 15:20:26,069:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:9: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
+
+2024-05-08 15:20:26,069:INFO:Initializing load_model()
+2024-05-08 15:20:26,069:INFO:load_model(model_name=modelos_entrenados/5mm_glassjet_zona_43, platform=None, authentication=None, verbose=True)
+2024-05-08 15:20:26,085:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:26,100:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneClassSVM from version 1.4.1.post1 when using version 1.4.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+
+2024-05-08 15:20:26,100:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pycaret\internal\pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '23.3.1', 'setuptools': '69.5.1', 'pycaret': '3.3.2', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.2', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.1', 'requests': '2.31.0', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.14', 'machine': 'AMD64'}}
+pickle: {'deps_info': {'pip': '24.0', 'setuptools': '69.2.0', 'pycaret': '3.3.0', 'IPython': '8.20.0', 'ipywidgets': '8.1.2', 'tqdm': '4.66.2', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.1.post1', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '4.3.0', 'numba': '0.59.0', 'requests': '2.31.0', 'matplotlib': '3.8.3', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.19.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.1', 'sktime': '0.27.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.3', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '3.4.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.11.8', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2024-05-08 15:20:26,100:INFO:Initializing predict_model()
+2024-05-08 15:20:26,100:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001BBC0E0CDC0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['REAL TEMPERATURE ZONE 43',
+                                             'RECIPE TEMPERATURE ZONE 43'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 OCSVM(cache_size=3072, coef0=0.0, contamination=0.05, degree=3, gamma=0.1,
+   kernel='rbf', max_iter=-1, nu=0.5, shrinking=True, tol=0.001,
+   verbose=False))]), ml_usecase=None)
+2024-05-08 15:20:26,100:INFO:Set up data.
+2024-05-08 15:20:26,117:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:26,121:WARNING:C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but OneClassSVM was fitted without feature names
+  warnings.warn(
+
+2024-05-08 15:20:26,123:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:16: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if (new_prediction["Anomaly"][0]==0) & (abs(df_ultimo_dato_real.iloc[0][i]-df_ultimo_dato_set_point.iloc[0][i]) < 5):
+
+2024-05-08 15:20:26,124:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py:17: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  new_prediction['Anomaly'][0] = 0
+
