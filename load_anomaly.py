@@ -1,5 +1,5 @@
 import pandas as pd
-from conect_sql import conn 
+from conect_sql import get_database
 from logic_anomaly import ejecutar_modelo, salida_anomalia
 
 #Lectura de archivo excel que contiene el nombre de los modelos segun el nombre de la receta
@@ -9,10 +9,11 @@ receta_modelo = pd.read_excel('modelos_entrenados/receta_modelos.xlsx')
 zonas = pd.read_excel('modelos_entrenados/zonas.xlsx')
 
 #Lectura de las variables en el DB
-Lectura_BD=pd.read_sql(sql=f"SELECT * FROM DIRECCIONES_MODBUS where ZONA='TAMGLASS' and METODO='EVN'", con=conn)
+query=f"SELECT * FROM DIRECCIONES_MODBUS where ZONA='TAMGLASS' and METODO='EVN'"
+lectura_BD=get_database(query)
 
 # Reemplazar NaN o None por 0 en el DataFrame
-Lectura_BD.fillna(0, inplace=True)
+lectura_BD.fillna(0, inplace=True)
 
 #Crear diccionarios vacios para mis ultimos datos de la DB
 ultimo_dato_set_point={}
@@ -22,16 +23,18 @@ prediction_concat['ubicacion']=()
 for i in range(8):
 
     #String de las variables a evaluar en la DB
-    variable_set_point=Lectura_BD['VARIABLE'][2+(i*2)]
-    variable_real=Lectura_BD['VARIABLE'][3+(i*2)]
+    variable_set_point=lectura_BD['VARIABLE'][2+(i*2)]
+    variable_real=lectura_BD['VARIABLE'][3+(i*2)]
     
     #String del nombre de la zona a evaluar tanto set point como real
     zona_set_point = zonas["ZONAS"][i*2]
     zona_real = zonas["ZONAS"][1+(i*2)]
     
     #Lectura de ultimos datos con SQL
-    ultimo_dato_set_point[zona_set_point]=pd.read_sql(sql=f"SELECT TOP 1 DATO FROM {variable_set_point} ORDER BY TIEMPO DESC", con=conn).iloc[0][0]
-    ultimo_dato_real[zona_real]=pd.read_sql(sql=f"SELECT TOP 1 DATO FROM {variable_real} ORDER BY TIEMPO DESC", con=conn).iloc[0][0]
+    query=f"SELECT TOP 1 DATO FROM {variable_set_point} ORDER BY TIEMPO DESC"
+    ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+    query=f"SELECT TOP 1 DATO FROM {variable_real} ORDER BY TIEMPO DESC"
+    ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
     
     #Convertir mi diccionario de SQL en un dataFrame
     df_ultimo_dato_set_point = pd.DataFrame([ultimo_dato_set_point])
@@ -41,7 +44,8 @@ for i in range(8):
     data_prediccion_DB = pd.concat([df_ultimo_dato_real[zona_real], df_ultimo_dato_set_point[zona_set_point]], axis=1)
     
     #Lectura del nombre de la ultima receta ingresada en el DB
-    ultimo_nombre_receta=pd.read_sql(sql=f"SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC", con=conn).iloc[0][0]
+    query=f"SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
+    ultimo_nombre_receta=get_database(query).iloc[0][0]
     
     prediction_concat=ejecutar_modelo(receta_modelo, ultimo_nombre_receta, i ,data_prediccion_DB,df_ultimo_dato_real,df_ultimo_dato_set_point, prediction_concat)
 entrada_plc=salida_anomalia(prediction_concat)
