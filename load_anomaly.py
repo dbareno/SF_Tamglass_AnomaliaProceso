@@ -1,5 +1,5 @@
 import pandas as pd
-from conect_sql import get_database
+from sql_utilities import get_database
 from logic_anomaly import ejecutar_modelo, salida_anomalia
 
 #Lectura de archivo excel que contiene el nombre de los modelos segun el nombre de la receta

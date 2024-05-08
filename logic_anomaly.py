@@ -1,7 +1,8 @@
 from pycaret.anomaly import *
-from conect_sql import *
+from sql_utilities import *
 import pandas as pd
-
+from sql_utilities import get_database
+from send_email import enviar_mail
 
 def ejecutar_modelo(receta_modelo, ultimo_nombre_receta,i, data_prediccion_DB,df_ultimo_dato_real,df_ultimo_dato_set_point,prediction_concat):
 
@@ -30,3 +31,23 @@ def salida_anomalia(prediction_concat):
         return 1 
     else:
         return 0
+
+def send_email_tg_anomaly(entrada_plc,prediction_concat,variable,dato,setpoint,i):
+    if entrada_plc == 1:
+        query='SELECT TOP 4 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC'    
+        ultimo_SQL_id=get_database(query)
+        if ultimo_SQL_id.iloc[0].equals(ultimo_SQL_id.iloc[3]):
+            anomalia_mongos = 1
+            for i in prediction_concat.index:
+                if prediction_concat.iloc[i][3]==1:
+                    variable[f'Horno Tamglass zona {36+i}'] = f'Temperatura piso zona {36+i}'
+                    dato[f'TEMPERATURA REAL ZONA {36+i}'] = prediction_concat[f'REAL TEMPERATURE ZONE {36+i}'][i]
+                    setpoint[f'TEMPERATURA SET POINT ZONA {36+i}'] = prediction_concat[f'RECIPE TEMPERATURE ZONE {36+i}'][i]
+                    query='SELECT TOP 1 TIEMPO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC'
+                    tiempo = get_database(query).iloc[0][0]
+            query='SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC'
+            receta= get_database(query).iloc[0][0]
+            enviar_mail(variable, dato, tiempo, receta, setpoint)                
+        else: 
+            anomalia_mongos = 0
+    else:anomalia_mongos = 0
