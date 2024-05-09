@@ -140691,3 +140691,486 @@ A value is trying to be set on a copy of a slice from a DataFrame
 See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
   new_prediction['Anomaly'][0] = 0
 
+2024-05-09 14:58:07,858:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 14:58:07,858:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 14:58:07,858:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 14:58:07,858:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 14:58:10,424:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 14:58:10,550:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 14:58:10,565:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 14:58:10,695:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 14:58:10,770:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:00:11,302:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:00:11,302:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:00:11,302:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:00:11,303:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:00:15,862:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:00:16,023:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:00:16,045:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:00:16,209:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:00:16,265:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:02:08,567:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:02:08,567:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:02:08,568:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:02:08,568:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:02:11,407:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:02:11,524:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:02:11,551:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:02:11,656:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:02:11,748:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:04:22,679:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:04:22,681:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:04:22,681:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:04:22,682:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:04:29,064:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:04:29,153:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:04:29,177:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:04:29,292:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:04:29,386:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:06:09,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:06:09,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:06:09,217:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:06:09,217:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:06:13,051:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:06:13,166:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:06:13,192:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:06:13,330:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:06:13,406:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:07:01,948:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:07:01,948:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:07:01,948:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:07:01,948:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:07:04,421:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:07:04,479:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:07:04,498:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:07:04,566:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:07:04,649:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:08:08,357:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:08:08,357:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:08:08,357:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:08:08,357:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:08:10,705:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:08:10,811:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:08:10,838:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:08:10,933:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:08:11,013:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:10:10,166:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:10:10,166:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:10:10,166:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:10:10,166:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:10:14,153:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:10:14,295:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:10:14,326:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:10:14,563:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:10:14,642:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:12:10,148:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:12:10,148:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:12:10,148:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:12:10,148:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:12:13,556:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:12:13,712:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:12:13,766:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:12:13,891:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:12:14,011:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:14:11,308:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:14:11,311:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:14:11,311:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:14:11,311:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:14:15,884:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:14:16,002:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:14:16,036:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:14:16,153:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:14:16,239:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:15:06,396:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:15:06,396:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:15:06,396:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:15:06,396:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:15:09,290:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:15:09,348:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:15:09,379:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:15:09,480:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:15:09,588:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:16:08,022:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:08,022:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:08,022:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:08,022:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:10,948:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:16:11,044:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:16:11,066:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:16:11,154:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:16:11,237:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:16:23,894:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:23,894:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:23,894:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:23,894:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:16:26,385:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:16:26,450:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:16:26,513:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:16:26,664:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:16:26,790:WARNING:c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:18:07,780:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:18:07,780:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:18:07,780:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:18:07,780:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:18:10,328:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:18:10,408:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:18:10,439:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:18:10,549:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:18:10,634:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:20:07,199:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:20:07,200:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:20:07,200:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:20:07,200:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:20:09,571:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:20:09,677:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:20:09,693:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:20:09,757:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:20:09,803:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:22:06,541:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:22:06,541:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:22:06,541:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:22:06,541:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:22:08,900:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:22:08,947:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:22:08,963:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:22:09,042:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:22:09,089:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:24:06,838:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:24:06,838:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:24:06,838:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:24:06,838:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:24:09,328:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:24:09,391:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:24:09,406:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:24:09,470:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:24:09,517:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:26:06,897:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:26:06,897:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:26:06,897:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:26:06,897:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:26:10,072:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:26:10,119:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:26:10,150:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:26:10,213:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:26:10,279:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:28:13,315:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:28:13,315:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:28:13,315:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:28:13,315:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:28:16,868:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:28:17,025:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:28:17,056:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:28:17,182:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:28:17,277:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 15:30:08,815:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:30:08,815:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:30:08,815:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:30:08,815:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 15:30:12,394:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:30:12,498:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 15:30:12,513:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 15:30:12,666:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 15:30:12,770:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+
+2024-05-09 16:14:19,184:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 16:14:19,184:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 16:14:19,185:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 16:14:19,185:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-05-09 16:14:43,760:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 16:14:43,843:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\sql_utilities.py:43: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  bd = pd.read_sql(sql=query, con=conn)
+
+2024-05-09 16:14:43,898:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:35: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+
+2024-05-09 16:14:44,060:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:37: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+
+2024-05-09 16:14:44,142:WARNING:C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py:48: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  ultimo_nombre_receta=get_database(query).iloc[0][0]
+

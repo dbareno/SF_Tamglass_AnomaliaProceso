@@ -5,7 +5,6 @@ from sql_utilities import get_database
 from send_email import enviar_mail
 
 def ejecutar_modelo(receta_modelo, ultimo_nombre_receta,i, data_prediccion_DB,df_ultimo_dato_real,df_ultimo_dato_set_point,prediction_concat):
-
     #Seleccion automatica de modelo segun excel de relacion
     modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
     # print(modelo_correspondiente)
@@ -24,6 +23,7 @@ def ejecutar_modelo(receta_modelo, ultimo_nombre_receta,i, data_prediccion_DB,df
         
     #concatenar en nuevo df el valor de mis anomalías    
     prediction_concat= pd.concat([prediction_concat,new_prediction],axis=0)   
+    prediction_concat = prediction_concat.reset_index(drop=True)
     return prediction_concat
 
 def salida_anomalia(prediction_concat):    
