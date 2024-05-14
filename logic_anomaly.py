@@ -47,7 +47,16 @@ def send_email_tg_anomaly(entrada_plc,prediction_concat,variable,dato,setpoint,i
                     tiempo = get_database(query).iloc[0][0]
             query='SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC'
             receta= get_database(query).iloc[0][0]
-            enviar_mail(variable, dato, tiempo, receta, setpoint)                
+            valores_dato = list(dato.values())
+            valores_setpoint = list(setpoint.values())
+            resultado = [abs(v1 - v2) for v1, v2 in zip(valores_dato, valores_setpoint)]
+            if any(valor < 5 for valor in resultado):
+                enviar_mail(variable, dato, tiempo, receta, setpoint)
+                print("Falso Positivo")
+                print(resultado)
+            else:
+                print("Verdadero positivo")    
+                print(resultado)       
         else: 
             anomalia_mongos = 0
     else:anomalia_mongos = 0
