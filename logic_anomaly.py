@@ -5,7 +5,6 @@ from sql_utilities import get_database
 from send_email import enviar_mail
 
 def ejecutar_modelo(receta_modelo, ultimo_nombre_receta,i, data_prediccion_DB,df_ultimo_dato_real,df_ultimo_dato_set_point,prediction_concat):
-
     #Seleccion automatica de modelo segun excel de relacion
     modelo_correspondiente = receta_modelo.loc[receta_modelo['Hornos_Tamglass_Nombre_Receta'] == ultimo_nombre_receta].iloc[0][i+1]
     # print(modelo_correspondiente)
@@ -24,6 +23,7 @@ def ejecutar_modelo(receta_modelo, ultimo_nombre_receta,i, data_prediccion_DB,df
         
     #concatenar en nuevo df el valor de mis anomalías    
     prediction_concat= pd.concat([prediction_concat,new_prediction],axis=0)   
+    prediction_concat = prediction_concat.reset_index(drop=True)
     return prediction_concat
 
 def salida_anomalia(prediction_concat):    
@@ -47,7 +47,16 @@ def send_email_tg_anomaly(entrada_plc,prediction_concat,variable,dato,setpoint,i
                     tiempo = get_database(query).iloc[0][0]
             query='SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC'
             receta= get_database(query).iloc[0][0]
-            enviar_mail(variable, dato, tiempo, receta, setpoint)                
+            valores_dato = list(dato.values())
+            valores_setpoint = list(setpoint.values())
+            resultado = [abs(v1 - v2) for v1, v2 in zip(valores_dato, valores_setpoint)]
+            if any(valor < 5 for valor in resultado):
+                enviar_mail(variable, dato, tiempo, receta, setpoint)
+                print("Falso Positivo")
+                print(resultado)
+            else:
+                print("Verdadero positivo")    
+                print(resultado)       
         else: 
             anomalia_mongos = 0
     else:anomalia_mongos = 0

@@ -35,7 +35,7 @@ def enviar_mail(variable, dato, tiempo, receta, setpoint):
     </head>
     <body>
     <div class="container">
-        <h1>Alerta AGP sglass</h1>
+        <h1>Seguimiento Anomalía AGP sglass</h1>
         <p>Se ha detectado la siguiente anomalía:</p>
         <p> Hora: {tiempot} </p>
         <p class="alert">Tipo de anomalia: {tipo_alerta}</p>
@@ -43,7 +43,7 @@ def enviar_mail(variable, dato, tiempo, receta, setpoint):
         <p>Temperatura SetPoint: {setpoint} </p>
         <p>Receta: {receta} </p>
 
-        <p>Por favor, tome las medidas necesarias.</p>
+        <p>Falso positivo detectado.</p>
         <p>Esto es un correo enviado automaticamente, atentamente equipo de Smart Factory AGPsglass Colombia</p>
     </div>
     </body>
@@ -56,7 +56,7 @@ def enviar_mail(variable, dato, tiempo, receta, setpoint):
                     #'rmartinez@agpglass.com','mcastiblanco@agpglass.com','jparraga@agpglass.com']
     #email["To"] = destinatario
     #email["To"] = ["alertaanomaliasagpglass.com","jparraga@agpglass.com"]
-    email["Subject"] = "Sistemas Anomalias AGP"
+    email["Subject"] = "Segumiento FP - Anomalias AGP"
     #email.set_content(mensaje)
     email.add_alternative(mensaje, subtype='html')
     
