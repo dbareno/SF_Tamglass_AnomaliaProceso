@@ -1,6 +1,6 @@
 import pandas as pd
-from sql_utilities import get_database
-from logic_anomaly import ejecutar_modelo, salida_anomalia
+from sql_utilities import SqlUtilities
+from logic_anomaly import LogicAnomaly
 
 #Lectura de archivo excel que contiene el nombre de los modelos segun el nombre de la receta
 receta_modelo = pd.read_excel('modelos_entrenados/receta_modelos.xlsx')
@@ -10,7 +10,7 @@ zonas = pd.read_excel('modelos_entrenados/zonas.xlsx')
 
 #Lectura de las variables en el DB
 query=f"SELECT * FROM DIRECCIONES_MODBUS where ZONA='TAMGLASS' and METODO='EVN'"
-lectura_BD=get_database(query)
+lectura_BD=SqlUtilities.get_database(query)
 
 # Reemplazar NaN o None por 0 en el DataFrame
 lectura_BD.fillna(0, inplace=True)
@@ -32,9 +32,9 @@ for i in range(8):
     
     #Lectura de ultimos datos con SQL
     query=f"SELECT TOP 1 DATO FROM {variable_set_point} ORDER BY TIEMPO DESC"
-    ultimo_dato_set_point[zona_set_point]=get_database(query).iloc[0][0]
+    ultimo_dato_set_point[zona_set_point]=SqlUtilities.get_database(query).iloc[0][0]
     query=f"SELECT TOP 1 DATO FROM {variable_real} ORDER BY TIEMPO DESC"
-    ultimo_dato_real[zona_real]=get_database(query).iloc[0][0]
+    ultimo_dato_real[zona_real]=SqlUtilities.get_database(query).iloc[0][0]
     
     #Convertir mi diccionario de SQL en un dataFrame
     df_ultimo_dato_set_point = pd.DataFrame([ultimo_dato_set_point])
@@ -45,10 +45,10 @@ for i in range(8):
     
     #Lectura del nombre de la ultima receta ingresada en el DB
     query=f"SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
-    ultimo_nombre_receta=get_database(query).iloc[0][0]
+    ultimo_nombre_receta=SqlUtilities.get_database(query).iloc[0][0]
     
-    prediction_concat=ejecutar_modelo(receta_modelo, ultimo_nombre_receta, i ,data_prediccion_DB,df_ultimo_dato_real,df_ultimo_dato_set_point, prediction_concat)
-entrada_plc=salida_anomalia(prediction_concat)
+    prediction_concat=LogicAnomaly.ejecutar_modelo(receta_modelo, ultimo_nombre_receta, i ,data_prediccion_DB,df_ultimo_dato_real,df_ultimo_dato_set_point, prediction_concat)
+entrada_plc=LogicAnomaly.salida_anomalia(prediction_concat)
 print(f'la salida digital para la anomalia es {entrada_plc}')
 
     
