@@ -9,14 +9,14 @@ import pandas as pd
 #Credeciales_PLC
 credenciales_plc = r'data_loader/credenciales_plc.env'
 
-#conexión PLC
-client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
+
 #Enviar Seguimiento falsos Positivos
 LogicAnomaly.send_email_tg_anomaly(entrada_plc, prediction_concat,variable={},dato={},setpoint={}, i=0)
-"""
+
 #Modificar registro PLC
-PlcUtilities.write_plc(client, direccion_modbus_anomaly)
-"""
+client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
+PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+
 #Cargar Mongos
 anomalia_mongos, dato, variable=LogicAnomaly.send_email_tg_anomaly(entrada_plc, prediction_concat,variable={},dato={},setpoint={}, i=0)
 if anomalia_mongos == 1:
