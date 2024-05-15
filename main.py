@@ -4,24 +4,19 @@ from plc_utilities import PlcUtilities
 from sql_utilities import SqlUtilities
 from mongo_connector import MongoConnector, logging
 import pandas as pd 
-from dotenv import dotenv_values
+
 
 #Credeciales_PLC
 credenciales_plc = r'data_loader/credenciales_plc.env'
-credenciales = dotenv_values(credenciales_plc)
-plc_ip=credenciales['IP']
-plc_port=credenciales['PUERTO']
-direccion_modbus_anomaly=credenciales['DIRECCION_MODBUS']
 
 #conexión PLC
-client = PlcUtilities.conect_plc(plc_ip, plc_port, direccion_modbus_anomaly)
-
-#Modificar registro PLC
-PlcUtilities.write_plc(client, direccion_modbus_anomaly)
-
+client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
 #Enviar Seguimiento falsos Positivos
 LogicAnomaly.send_email_tg_anomaly(entrada_plc, prediction_concat,variable={},dato={},setpoint={}, i=0)
-
+"""
+#Modificar registro PLC
+PlcUtilities.write_plc(client, direccion_modbus_anomaly)
+"""
 #Cargar Mongos
 anomalia_mongos, dato, variable=LogicAnomaly.send_email_tg_anomaly(entrada_plc, prediction_concat,variable={},dato={},setpoint={}, i=0)
 if anomalia_mongos == 1:

@@ -1,14 +1,19 @@
 from pymodbus.client import ModbusTcpClient
 from pymodbus.exceptions import ConnectionException
+from dotenv import dotenv_values
 import time
 from execute_models import entrada_plc
 import struct
 
 class PlcUtilities:
-    def conect_plc(plc_ip, plc_port, direccion_modbus_anomaly):
+    def conect_plc(credenciales_plc):
+        credenciales = dotenv_values(credenciales_plc)
+        plc_ip=credenciales['IP']
+        plc_port=credenciales['PUERTO']
+        direccion_modbus_anomaly=credenciales['DIRECCION_MODBUS']
         client = ModbusTcpClient(plc_ip, port=plc_port, source_address=None)
         client.connect()
-        return client
+        return client, direccion_modbus_anomaly
 
     def write_plc(client, direccion_modbus_anomaly):
         if entrada_plc == 1:
