@@ -16,15 +16,22 @@ try:
         entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
     )
 except Exception as e:
-    logging.error(f"Se ha detectado el siguiente problema en send_email_tg_anomaly: {e}", exc_info=True)
+    logging.error(
+        f"Se ha detectado el siguiente problema en send_email_tg_anomaly: {e}",
+        exc_info=True,
+    )
 
 # Modificar registro PLC
 try:
     credenciales_plc = r"data_loader/credenciales_plc.env"
-    client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+    client = PlcUtilities.conect_plc(credenciales_plc)
     PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
 except Exception as e:
-    logging.error(f"Se ha detectado el siguiente problema en la escritura del registro en PLC: {e}", exc_info=True)
+    logging.error(
+        f"Se ha detectado el siguiente problema en la escritura del registro en PLC: {e}",
+        exc_info=True,
+    )
 
 # Cargar Mongos
 anomalia_mongos, dato, variable = LogicAnomaly.send_email_tg_anomaly(

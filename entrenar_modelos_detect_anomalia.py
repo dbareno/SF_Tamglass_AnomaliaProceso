@@ -14,12 +14,12 @@ datos_csv = pd.read_csv(archivo_csv, sep=",", encoding="latin1")
 
 # Filtro por espesor
 data = datos_csv[
-    (datos_csv["GLASS THICKNESS"] == 80)
-    & (datos_csv["OVEN RECIPE NAME"] == "8MM GLASSJET")
+    (datos_csv["GLASS THICKNESS"] == 120)
+    & (datos_csv["OVEN RECIPE NAME"] == "12MM CHAFLAN GRANDES")
 ]
 # data = datos_csv[(datos_csv["OVEN RECIPE NAME"] == "5MM CRISTAL GRIS")]
-zona_analisis_real = "REAL TEMPERATURE ZONE 37"
-zona_analisis_setpoint = "RECIPE TEMPERATURE ZONE 37"
+zona_analisis_real = "REAL TEMPERATURE ZONE 43"
+zona_analisis_setpoint = "RECIPE TEMPERATURE ZONE 43"
 # Añadir columna de fecha completa
 data["fecha completa"] = data["Date"] + "" + data["Time"]
 
@@ -54,7 +54,7 @@ modelo = create_model(
     coef0=0.0,
     contamination=0.5,
     degree=3,
-    gamma=0.9,
+    gamma="auto",
     kernel="rbf",
     nu=0.9,
     tol=0.1,
@@ -97,5 +97,5 @@ plt.show()
 
 
 # save pipeline
-save_model(modelo, "modelos_entrenados/8mm_glassjet_zona_37")
+save_model(modelo, "modelos_entrenados/12mm_chaflan_grande_zona_43")
 # save_model(modelo, 'modelos_entrenados/entrenamiento_prueba')

@@ -762,3 +762,289 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
     entrada_plc, prediction_concat=ExecuteModels.execute_model()
 TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:20:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:22:20 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:24:20 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:24:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:26:16 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:26:17 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:28:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:28:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:30:17 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:30:17 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:32:16 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:32:16 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:32:47 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:32:47 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:34:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:34:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:34:26 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:34:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:36:20 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:36:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:38:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:38:12 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:39:42 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:39:42 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:40:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:40:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:42:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:42:12 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:44:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:44:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:46:11 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:46:12 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:48:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    self.client.connect()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:48:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 40, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:49:21 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:49:22 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 41, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:50:11 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:50:11 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 41, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:50:43 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:50:44 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 41, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:52:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:52:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 41, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-17 16:54:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:54:37 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:56:14 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:56:19 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:56:48 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 16:58:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    direccion_modbus_anomaly=PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 17:00:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    # Modificar registro PLC
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-17 17:02:17 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
