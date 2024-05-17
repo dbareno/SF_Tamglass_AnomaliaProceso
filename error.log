@@ -1,0 +1,750 @@
+2024-05-17 07:52:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 07:54:15 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 07:56:16 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 07:58:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:00:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:02:17 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:04:28 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:06:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:08:24 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:10:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:12:24 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:40:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 08:42:24 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'self' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 29, in <module>
+    MongoConnector.insert_single_document(self, dict, collection=None)
+NameError: name 'self' is not defined
+2024-05-17 13:03:16 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:04:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:04:37 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:06:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:06:46 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:07:18 [ERROR]: Se ha detectado el siguiente problema: name 'credenciales_plc' is not defined
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
+NameError: name 'credenciales_plc' is not defined
+2024-05-17 13:08:08 [ERROR]: Se ha detectado el siguiente problema: name 'credenciales_plc' is not defined
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
+NameError: name 'credenciales_plc' is not defined
+2024-05-17 13:08:13 [ERROR]: Se ha detectado el siguiente problema: name 'credenciales_plc' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    client, direccion_modbus_anomaly = PlcUtilities.conect_plc(credenciales_plc)
+NameError: name 'credenciales_plc' is not defined
+2024-05-17 13:10:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:12:11 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:14:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:16:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:18:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:20:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:22:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:24:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:26:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:28:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:30:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:32:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:34:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:36:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:38:11 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:40:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:42:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:44:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:46:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:48:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:50:19 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:52:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:54:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:56:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 13:58:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:00:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:02:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:04:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:06:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:08:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:10:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:12:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:14:11 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:16:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:18:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:20:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:22:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:24:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:26:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:28:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:30:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:32:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:34:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:36:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:38:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:40:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:42:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:44:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:46:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:48:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:50:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:52:13 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:54:11 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:56:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 14:58:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:00:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:02:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:04:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:06:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:08:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:10:11 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:12:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:14:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:16:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:18:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:20:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:22:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:24:16 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:26:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:28:19 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:30:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:32:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:34:16 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:36:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:38:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:40:15 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:42:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:44:14 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:46:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:48:18 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:50:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:51:47 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:52:12 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 24, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:53:58 [ERROR]: Se ha detectado el siguiente problema: single positional indexer is out-of-bounds
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 10, in <module>
+    entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py", line 70, in execute_model
+    self.prediction_concat = LogicAnomaly.ejecutar_modelo(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 18, in ejecutar_modelo
+    modelo_correspondiente = receta_modelo.loc[
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pandas\core\indexing.py", line 1153, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pandas\core\indexing.py", line 1714, in _getitem_axis
+    self._validate_integer(key, axis)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pandas\core\indexing.py", line 1647, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+2024-05-17 15:53:58 [ERROR]: Se ha detectado el siguiente problema: name 'entrada_plc' is not defined
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 18, in <module>
+    entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
+NameError: name 'entrada_plc' is not defined
+2024-05-17 15:53:58 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 15:54:10 [ERROR]: Se ha detectado el siguiente problema: single positional indexer is out-of-bounds
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 10, in <module>
+    entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\execute_models.py", line 70, in execute_model
+    self.prediction_concat = LogicAnomaly.ejecutar_modelo(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 18, in ejecutar_modelo
+    modelo_correspondiente = receta_modelo.loc[
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pandas\core\indexing.py", line 1153, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pandas\core\indexing.py", line 1714, in _getitem_axis
+    self._validate_integer(key, axis)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pandas\core\indexing.py", line 1647, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+2024-05-17 15:54:10 [ERROR]: Se ha detectado el siguiente problema: name 'entrada_plc' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 18, in <module>
+    entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
+NameError: name 'entrada_plc' is not defined
+2024-05-17 15:54:10 [ERROR]: Se ha detectado el siguiente problema: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
