@@ -748,3 +748,17 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
     entrada_plc, prediction_concat=ExecuteModels.execute_model()
 TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:18:07 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+2024-05-17 16:18:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 25, in <module>
+    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 21, in write_plc
+    entrada_plc, prediction_concat=ExecuteModels.execute_model()
+TypeError: ExecuteModels.execute_model() missing 1 required positional argument: 'self'
