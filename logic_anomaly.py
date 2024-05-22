@@ -84,10 +84,14 @@ class LogicAnomaly:
                 if any(valor < 5 for valor in resultado):
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
                     print("Falso Positivo")
-                    print(f'la diferencia entre la temperatura real y setpoint es de {resultado}°C')
+                    print(
+                        f"la diferencia entre la temperatura real y setpoint es de {resultado}°C"
+                    )
                 else:
                     print("Verdadero positivo")
-                    print(f'la diferencia entre la temperatura real y setpoint es de {resultado}°C')
+                    print(
+                        f"la diferencia entre la temperatura real y setpoint es de {resultado}°C"
+                    )
             else:
                 anomalia_mongos = 0
         else:

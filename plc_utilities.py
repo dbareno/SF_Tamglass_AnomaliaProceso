@@ -23,28 +23,35 @@ class PlcUtilities:
 
     def write_coil_plc(self, entrada_plc, direccion_modbus_anomaly):
         if entrada_plc == 1:
-            self.client.write_coil(
-                direccion_modbus_anomaly, 0
-            )  # Registro M tipo contact (no necesariamente solo coils)
+            self.client.write_coil(direccion_modbus_anomaly, 0)
         else:
             self.client.write_coil(
                 direccion_modbus_anomaly, 1
             )  # Activa el regsitro cuando no hay anomalia
-    
+
     def read_holding_registers_plc(self, direccion_modbus_anomaly):
-        self.resultado1 = self.client.read_holding_registers(direccion_modbus_anomaly, 2) # MARCAS M
+        self.resultado1 = self.client.read_holding_registers(
+            direccion_modbus_anomaly, 2
+        )  # MARCAS M
         self.raw_values = self.resultado1.registers
         self.combined_value = (self.raw_values[0] << 16) | self.raw_values[1]
-        self.valor = struct.unpack('>f', struct.pack('>I', self.combined_value))[0]
+        self.valor = struct.unpack(">f", struct.pack(">I", self.combined_value))[0]
         print("Float value:", self.valor)
         self.valor = self.resultado1.registers[:]
         print(self.valor)
 
     def read_coil_plc(self, direccion_modbus_anomaly):
-        self.resultado1 = self.client.read_holding_registers(direccion_modbus_anomaly, 2) # MARCAS M
-        self.raw_values = self.resultado1.registers
-        self.combined_value = (self.raw_values[0] << 16) | self.raw_values[1]
-        self.valor = struct.unpack('>f', struct.pack('>I', self.combined_value))[0]
-        print("Float value:", self.valor)
-        self.valor = self.resultado1.registers[:]
-        print(self.valor)
+        self.resultado = self.client.read_coils(direccion_modbus_anomaly, 1)
+        self.valor_actual = self.resultado.bits[0]
+        return self.valor_actual
+
+        # self.resultado1 = self.client.read_holding_registers(
+        #     direccion_modbus_anomaly, 2
+        # )  # MARCAS M
+        # self.raw_values = self.resultado1.registers
+        # self.combined_value = (self.raw_values[0] << 16) | self.raw_values[1]
+        # self.valor = struct.unpack(">f", struct.pack(">I", self.combined_value))[0]
+        # # print("Float value:", self.valor)
+        # self.valor = self.resultado1.registers[:]
+        # # print(self.valor)
+        # return self.valor
