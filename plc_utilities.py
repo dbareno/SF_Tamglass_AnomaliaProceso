@@ -21,13 +21,11 @@ class PlcUtilities:
         self.client.connect()
         return self.client
 
-    def write_coil_plc(self, entrada_plc, direccion_modbus_anomaly):
-        if entrada_plc == 1:
+    def write_coil_plc_true(self, direccion_modbus_anomaly):
+            self.client.write_coil(direccion_modbus_anomaly, 1)
+
+    def write_coil_plc_false(self, direccion_modbus_anomaly):
             self.client.write_coil(direccion_modbus_anomaly, 0)
-        else:
-            self.client.write_coil(
-                direccion_modbus_anomaly, 1
-            )  # Activa el regsitro cuando no hay anomalia
 
     def read_holding_registers_plc(self, direccion_modbus_anomaly):
         self.resultado1 = self.client.read_holding_registers(

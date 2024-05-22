@@ -81,7 +81,10 @@ class LogicAnomaly:
                 self = PlcUtilities()
                 direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
                 client = PlcUtilities.conect_plc(self)
-                if any(valor < 5 for valor in resultado):
+                registro_coil_plc = PlcUtilities.read_coil_plc(self, direccion_modbus_anomaly)
+
+                if any(valor < 5 for valor in resultado) and registro_coil_plc==0:
+                    PlcUtilities.write_coil_plc_true(self, int(direccion_modbus_anomaly))
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
                     print("Falso Positivo")
                     print(
@@ -96,4 +99,10 @@ class LogicAnomaly:
                 anomalia_mongos = 0
         else:
             anomalia_mongos = 0
+            credenciales_plc = r"data_loader/credenciales_plc.env"
+            self = PlcUtilities()
+            direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+            client = PlcUtilities.conect_plc(self)
+            PlcUtilities.write_coil_plc_false(self,int(direccion_modbus_anomaly))
+
         return anomalia_mongos, dato, variable
