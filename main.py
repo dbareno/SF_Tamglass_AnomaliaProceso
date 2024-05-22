@@ -12,7 +12,7 @@ entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
 
 # Enviar Seguimiento falsos Positivos
 try:
-    LogicAnomaly.send_email_tg_anomaly(
+    anomalia_mongos, dato, variable = LogicAnomaly.send_email_tg_anomaly(
         entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
     )
 except Exception as e:
@@ -24,19 +24,17 @@ except Exception as e:
 # Modificar registro PLC
 try:
     credenciales_plc = r"data_loader/credenciales_plc.env"
-    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
-    client = PlcUtilities.conect_plc(credenciales_plc)
-    PlcUtilities.write_plc(client, int(direccion_modbus_anomaly))
+    self = PlcUtilities()
+    direccion_modbus_anomaly = int(PlcUtilities.set_up(self, credenciales_plc))
+    client = PlcUtilities.conect_plc(self)
+    PlcUtilities.write_coil_plc(self, entrada_plc, direccion_modbus_anomaly)
+    #PlcUtilities.read_coil_plc()
 except Exception as e:
     logging.error(
         f"Se ha detectado el siguiente problema en la escritura del registro en PLC: {e}",
         exc_info=True,
     )
 
-# Cargar Mongos
-anomalia_mongos, dato, variable = LogicAnomaly.send_email_tg_anomaly(
-    entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
-)
 if anomalia_mongos == 1:
     try:
         query = (

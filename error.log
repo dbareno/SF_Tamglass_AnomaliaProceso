@@ -1048,3 +1048,352 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
     direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
 TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 08:38:46 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 08:38:50 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 47, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 08:40:21 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 08:40:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 47, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 08:42:20 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 08:42:25 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 47, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 08:44:21 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 08:44:25 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 47, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 09:04:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:06:06 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:06:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:13:28 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:15:00 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:16:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:18:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:20:47 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:22:20 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:24:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:26:17 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:28:16 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:30:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:34:16 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: 'ModbusTcpClient' object has no attribute 'client'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(client, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 30, in write_coil_plc
+    self.client.write_coil(
+AttributeError: 'ModbusTcpClient' object has no attribute 'client'
+2024-05-22 09:36:17 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.write_coil_plc() missing 1 required positional argument: 'entrada_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(int(direccion_modbus_anomaly))
+TypeError: PlcUtilities.write_coil_plc() missing 1 required positional argument: 'entrada_plc'
+2024-05-22 09:38:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.write_coil_plc() missing 1 required positional argument: 'entrada_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(self, entrada_plc)
+TypeError: PlcUtilities.write_coil_plc() missing 1 required positional argument: 'entrada_plc'
+2024-05-22 09:40:13 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(self, client, entrada_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 26, in write_coil_plc
+    client.write_coil(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+2024-05-22 09:42:59 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(self, client, entrada_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 26, in write_coil_plc
+    client.write_coil(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+2024-05-22 09:44:15 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(self, client, entrada_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 26, in write_coil_plc
+    client.write_coil(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+2024-05-22 09:46:15 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(self, entrada_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 26, in write_coil_plc
+    self.client.write_coil(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+2024-05-22 09:48:17 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 30, in <module>
+    PlcUtilities.write_coil_plc(self, entrada_plc, direccion_modbus_anomaly)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 26, in write_coil_plc
+    self.client.write_coil(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+2024-05-22 09:52:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 09:54:18 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 81, in send_email_tg_anomaly
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:54:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 09:55:44 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 81, in send_email_tg_anomaly
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:55:44 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 09:56:12 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 81, in send_email_tg_anomaly
+    direccion_modbus_anomaly = PlcUtilities.set_up(self=PlcUtilities())
+TypeError: PlcUtilities.set_up() missing 1 required positional argument: 'credenciales_plc'
+2024-05-22 09:56:12 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 09:57:26 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'str' object has no attribute 'plc_ip'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 83, in send_email_tg_anomaly
+    client = PlcUtilities.conect_plc(credenciales_plc)
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 19, in conect_plc
+    self.plc_ip, port=self.plc_port, source_address=None
+AttributeError: 'str' object has no attribute 'plc_ip'
+2024-05-22 09:57:26 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 09:58:15 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'str' object has no attribute 'plc_ip'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 83, in send_email_tg_anomaly
+    client = PlcUtilities.conect_plc(credenciales_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 19, in conect_plc
+    self.plc_ip, port=self.plc_port, source_address=None
+AttributeError: 'str' object has no attribute 'plc_ip'
+2024-05-22 09:58:15 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 09:59:10 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'str' object has no attribute 'plc_ip'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 83, in send_email_tg_anomaly
+    client = PlcUtilities.conect_plc(credenciales_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 19, in conect_plc
+    self.plc_ip, port=self.plc_port, source_address=None
+AttributeError: 'str' object has no attribute 'plc_ip'
+2024-05-22 09:59:10 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 31, in <module>
+    PlcUtilities.read_coil_plc()
+TypeError: PlcUtilities.read_coil_plc() missing 2 required positional arguments: 'self' and 'direccion_modbus_anomaly'
+2024-05-22 10:00:14 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'str' object has no attribute 'plc_ip'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 15, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 83, in send_email_tg_anomaly
+    client = PlcUtilities.conect_plc(credenciales_plc)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\plc_utilities.py", line 19, in conect_plc
+    self.plc_ip, port=self.plc_port, source_address=None
+AttributeError: 'str' object has no attribute 'plc_ip'
+2024-05-22 10:01:11 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 49, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:04:25 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 49, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:04:55 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 45, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:06:32 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:08:23 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:10:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:10:34 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 45, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+2024-05-22 10:12:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 45, in <module>
+    MongoConnector.insert_single_document(dict, collection=None)
+TypeError: MongoConnector.insert_single_document() missing 1 required positional argument: 'post'

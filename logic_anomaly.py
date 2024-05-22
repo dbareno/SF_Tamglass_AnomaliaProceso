@@ -2,6 +2,7 @@ from pycaret.anomaly import *
 import pandas as pd
 from sql_utilities import SqlUtilities
 from send_email import SendEmail
+from plc_utilities import PlcUtilities
 
 
 class LogicAnomaly:
@@ -76,13 +77,17 @@ class LogicAnomaly:
                 resultado = [
                     abs(v1 - v2) for v1, v2 in zip(valores_dato, valores_setpoint)
                 ]
+                credenciales_plc = r"data_loader/credenciales_plc.env"
+                self = PlcUtilities()
+                direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+                client = PlcUtilities.conect_plc(self)
                 if any(valor < 5 for valor in resultado):
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
                     print("Falso Positivo")
-                    print(resultado)
+                    print(f'la diferencia entre la temperatura real y setpoint es de {resultado}°C')
                 else:
                     print("Verdadero positivo")
-                    print(resultado)
+                    print(f'la diferencia entre la temperatura real y setpoint es de {resultado}°C')
             else:
                 anomalia_mongos = 0
         else:
