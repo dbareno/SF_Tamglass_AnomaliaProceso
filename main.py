@@ -32,6 +32,7 @@ entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
 
 
 # Enviar Seguimiento falsos Positivos
+
 try:
     anomalia_mongos, dato, variable = LogicAnomaly.send_email_tg_anomaly(
         entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
@@ -42,7 +43,7 @@ except Exception as e:
         exc_info=True,
     )
 
-
+"""
 if anomalia_mongos == 1:
     try:
         query = (
@@ -57,3 +58,5 @@ if anomalia_mongos == 1:
         )
 else:
     print("Funcionamiento normal")
+
+"""

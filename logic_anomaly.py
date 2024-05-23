@@ -81,7 +81,7 @@ class LogicAnomaly:
                 self = PlcUtilities()
                 direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
                 client = PlcUtilities.conect_plc(self)
-                registro_coil_plc = PlcUtilities.read_coil_plc(self, direccion_modbus_anomaly)
+                registro_coil_plc = PlcUtilities.read_coil_plc(self, int(direccion_modbus_anomaly))
 
                 if any(valor < 5 for valor in resultado) and registro_coil_plc==0:
                     PlcUtilities.write_coil_plc_true(self, int(direccion_modbus_anomaly))
@@ -97,6 +97,7 @@ class LogicAnomaly:
                     )
             else:
                 anomalia_mongos = 0
+                print("No se han dado los 3 ciclos de estabilización")
         else:
             anomalia_mongos = 0
             credenciales_plc = r"data_loader/credenciales_plc.env"
@@ -104,5 +105,5 @@ class LogicAnomaly:
             direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
             client = PlcUtilities.conect_plc(self)
             PlcUtilities.write_coil_plc_false(self,int(direccion_modbus_anomaly))
-
+            registro_coil_plc = PlcUtilities.read_coil_plc(self, int(direccion_modbus_anomaly))
         return anomalia_mongos, dato, variable
