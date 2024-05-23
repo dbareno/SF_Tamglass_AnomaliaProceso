@@ -38,7 +38,7 @@ class PlcUtilities:
         self.valor = self.resultado1.registers[:]
         print(self.valor)
 
-    def read_coil_plc(self, direccion_modbus_anomaly):
+    def read_coil_plc(self, direccion_modbus_anomaly:int):
         self.resultado = self.client.read_coils(direccion_modbus_anomaly, 1)
         self.valor_actual = self.resultado.bits[0]
         return self.valor_actual
