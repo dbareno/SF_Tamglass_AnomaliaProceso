@@ -43,7 +43,7 @@ except Exception as e:
         exc_info=True,
     )
 
-"""
+
 if anomalia_mongos == 1:
     try:
         query = (
@@ -51,7 +51,8 @@ if anomalia_mongos == 1:
         )
         time = SqlUtilities.get_database(query).iloc[0][0]
         dict = {"timestamp": time, "dato": dato, "ubicación": variable}
-        MongoConnector.insert_single_document(dict, collection=None)
+        self=MongoConnector()
+        #MongoConnector.insert_single_document(self, dict, collection=None)
     except Exception as e:
         logging.error(
             f"Se ha detectado el siguiente problema en MongoDB: {e}", exc_info=True
@@ -59,4 +60,4 @@ if anomalia_mongos == 1:
 else:
     print("Funcionamiento normal")
 
-"""
+
