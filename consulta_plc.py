@@ -1,4 +1,4 @@
-from plc_utilities import PlcUtilities
+from utilities.plc_utilities import PlcUtilities
 
 credenciales_plc = r"data_loader/credenciales_plc.env"
 self = PlcUtilities()

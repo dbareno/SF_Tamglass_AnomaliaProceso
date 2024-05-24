@@ -1,7 +1,7 @@
 import datetime
 import time
-from sql_utilities import SqlUtilities
-from plc_utilities import PlcUtilities
+from utilities.sql_utilities import SqlUtilities
+from utilities.plc_utilities import PlcUtilities
 
 
 class TimeUtilities:

@@ -1,8 +1,8 @@
 from execute_models import ExecuteModels
 from logic_anomaly import LogicAnomaly
-from plc_utilities import PlcUtilities
-from sql_utilities import SqlUtilities
-from mongo_connector import MongoConnector, logging
+from utilities.plc_utilities import PlcUtilities
+from utilities.sql_utilities import SqlUtilities
+from utilities.mongo_connector import MongoConnector, logging
 import json
 import sys
 

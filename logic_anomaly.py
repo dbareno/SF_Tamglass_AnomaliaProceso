@@ -1,9 +1,9 @@
 from pycaret.anomaly import *
 import pandas as pd
-from sql_utilities import SqlUtilities
-from send_email import SendEmail
-from plc_utilities import PlcUtilities
-from time_utilities import TimeUtilities
+from utilities.sql_utilities import SqlUtilities
+from utilities.send_email import SendEmail
+from utilities.plc_utilities import PlcUtilities
+from utilities.time_utilities import TimeUtilities
 
 
 class LogicAnomaly:

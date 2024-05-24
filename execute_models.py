@@ -1,5 +1,5 @@
 import pandas as pd
-from sql_utilities import SqlUtilities
+from utilities.sql_utilities import SqlUtilities
 from logic_anomaly import LogicAnomaly
 
 
