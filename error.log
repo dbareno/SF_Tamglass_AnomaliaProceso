@@ -2765,3 +2765,226 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 66, in <module>
     dato = dato[clave_dato]
 TypeError: 'float' object is not subscriptable
+2024-05-24 16:56:54 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 113, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 16:58:34 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 113, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:00:06 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 113, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:00:17 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 113, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:01:21 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:02:37 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:04:21 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:06:25 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:06:48 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:08:19 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:10:19 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:12:17 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:14:18 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:16:18 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:18:19 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:38:18 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:40:18 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:42:24 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:44:18 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:46:17 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:48:16 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:50:17 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:52:17 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:54:16 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 17:56:16 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 18:22:17 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 18:24:15 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 18:26:16 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'direccion_modbus_anomaly' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+UnboundLocalError: local variable 'direccion_modbus_anomaly' referenced before assignment
+2024-05-24 18:40:29 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'PlcUtilities' object has no attribute 'client'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 117, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 28, in write_coil_plc_false
+    self.client.write_coil(direccion_modbus_anomaly, 0)
+AttributeError: 'PlcUtilities' object has no attribute 'client'
+2024-05-24 18:40:57 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'PlcUtilities' object has no attribute 'client'
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 117, in send_email_tg_anomaly
+    PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 28, in write_coil_plc_false
+    self.client.write_coil(direccion_modbus_anomaly, 0)
+AttributeError: 'PlcUtilities' object has no attribute 'client'
+2024-05-24 18:42:43 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: 'PlcUtilities' object has no attribute 'client'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 117, in send_email_tg_anomaly
+    client = PlcUtilities.conect_plc(self)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 28, in write_coil_plc_false
+    self.client.write_coil(direccion_modbus_anomaly, 0)
+AttributeError: 'PlcUtilities' object has no attribute 'client'

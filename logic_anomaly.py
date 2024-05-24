@@ -54,6 +54,7 @@ class LogicAnomaly:
         entrada_plc, prediction_concat, variable, dato, setpoint, i
     ):
         if entrada_plc == 1:
+            mongos=1
             self=TimeUtilities()
             TimeUtilities.diferencia_tiempo(self)
             query = "SELECT TOP 4 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
@@ -110,6 +111,10 @@ class LogicAnomaly:
                 mongos = 0
                 tipo = "No se han dado los 3 ciclos de estabilizacion"
                 resultado = None
+                credenciales_plc = r"data_loader/credenciales_plc.env"
+                self = PlcUtilities()
+                direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+                client = PlcUtilities.conect_plc(self)
                 PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
         else:
             mongos = 0

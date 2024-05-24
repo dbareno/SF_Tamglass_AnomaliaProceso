@@ -69,6 +69,10 @@ if mongos == 1:
             setpoint_mongos = setpoint_mongos.item()
             variable_mongos = variable[clave_variable]
             descripcion = f"Se ha detectado una diferencia de temperatura de {elemento}°C"
+            if elemento < 5:
+                tipo_mongos='Falso Positivo'
+            else: 
+                tipo_mongos='Verdadero Positivo'
             print(dato_mongos)
             print(variable_mongos)
             dict = {
@@ -76,7 +80,7 @@ if mongos == 1:
                 "Ubicación": variable_mongos,
                 "Temperatura real": dato_mongos,
                 "Temperatura SetPoint": setpoint_mongos,
-                "Tipo": tipo,
+                "Tipo": tipo_mongos,
                 "Descripción": descripcion,
             }
             MongoConnector.insert_single_document(self, dict)
