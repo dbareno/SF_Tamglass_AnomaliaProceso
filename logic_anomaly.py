@@ -86,16 +86,20 @@ class LogicAnomaly:
 
                 if any(valor < 5 for valor in resultado) and registro_coil_plc == 0:
                     mongos = 1
+                    tipo = "Falso Positivo"
                     PlcUtilities.write_coil_plc_true(
                         self, int(direccion_modbus_anomaly)
                     )
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
-                    tipo = "Falso Positivo"
                 elif (valor < 5 for valor in resultado) and registro_coil_plc == 1:
+                    mongos = 0
+                    tipo = "Anomalia ya reportada"
+                elif registro_coil_plc == 0:
                     mongos = 1
-                else:
                     tipo = "Verdadero Positivo"
-                    mongos = 1
+                else:
+                    mongos = 0
+                    tipo = "Verdadero Positivo ya reportado"
             else:
                 mongos = 0
                 tipo = "No se han dado los 3 ciclos de estabilizacion"
@@ -103,7 +107,7 @@ class LogicAnomaly:
         else:
             mongos = 0
             resultado = None
-            tipo='No hay Anomalia'
+            tipo = "No hay Anomalia"
             credenciales_plc = r"data_loader/credenciales_plc.env"
             self = PlcUtilities()
             direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)

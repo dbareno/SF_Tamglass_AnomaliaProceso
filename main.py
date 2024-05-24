@@ -8,9 +8,9 @@ import sys
 
 query = "SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
 receta_actual = SqlUtilities.get_database(query).iloc[0][0]
-if receta_actual == 'PARO CURTO':
+if receta_actual == "PARO CURTO":
     print("El Tamglass está en PARO CURTO")
-    sys.exit()    
+    sys.exit()
 
 self = ExecuteModels()
 ExecuteModels.set_up(self)

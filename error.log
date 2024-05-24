@@ -2690,3 +2690,64 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
     return mongos, dato, variable, setpoint, tipo, resultado
 UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 12:50:26 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: too many values to unpack (expected 6)
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 44, in <module>
+    mongos, dato, variable, setpoint, tipo, resultado = (
+ValueError: too many values to unpack (expected 6)
+2024-05-24 12:52:23 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 105, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 12:54:38 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 105, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 12:56:30 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 12:57:20 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 12:57:55 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 12:58:33 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 13:01:38 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 13:02:32 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'self' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 45, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
+    self, int(direccion_modbus_anomaly)
+UnboundLocalError: local variable 'self' referenced before assignment
