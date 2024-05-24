@@ -8,9 +8,9 @@ import sys
 
 query = "SELECT TOP 1 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
 receta_actual = SqlUtilities.get_database(query).iloc[0][0]
-if receta_actual == "PARO CURTO":
+if receta_actual == 'PARO CURTO':
     print("El Tamglass está en PARO CURTO")
-    sys.exit()
+    sys.exit()    
 
 self = ExecuteModels()
 ExecuteModels.set_up(self)
@@ -55,26 +55,27 @@ except Exception as e:
 if mongos == 1:
     try:
         query = "SELECT TOP 1 TIEMPO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
-        time = SqlUtilities.get_database(query).iloc[0][0]
-        descripcion = f"Se ha detectado una diferencia de temperatura de {resultado}°C"
+        time_mongos = SqlUtilities.get_database(query).iloc[0][0]
+        
         with open("data_loader/credentials_mongos.json", "r") as file:
             credentials = json.load(file)
         self = MongoConnector(credentials)
-        for clave_variable, clave_dato, clave_setpoint in zip(
-            variable.keys(), dato.keys(), setpoint.keys()
+        for clave_variable, clave_dato, clave_setpoint, elemento in zip(
+            variable.keys(), dato.keys(), setpoint.keys(), resultado
         ):
-            dato = dato[clave_dato]
-            dato = dato.item()
-            setpoint = setpoint[clave_setpoint]
-            setpoint = setpoint.item()
-            variable = variable[clave_variable]
-            print(dato)
-            print(variable)
+            dato_mongos = dato[clave_dato]
+            dato_mongos = dato_mongos.item()
+            setpoint_mongos = setpoint[clave_setpoint]
+            setpoint_mongos = setpoint_mongos.item()
+            variable_mongos = variable[clave_variable]
+            descripcion = f"Se ha detectado una diferencia de temperatura de {elemento}°C"
+            print(dato_mongos)
+            print(variable_mongos)
             dict = {
-                "Inicio de ciclo": time,
-                "Ubicación": variable,
-                "Temperatura real": dato,
-                "Temperatura SetPoint": setpoint,
+                "Inicio del ciclo": time_mongos,
+                "Ubicación": variable_mongos,
+                "Temperatura real": dato_mongos,
+                "Temperatura SetPoint": setpoint_mongos,
                 "Tipo": tipo,
                 "Descripción": descripcion,
             }

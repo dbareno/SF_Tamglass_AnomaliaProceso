@@ -3,6 +3,7 @@ import pandas as pd
 from sql_utilities import SqlUtilities
 from send_email import SendEmail
 from plc_utilities import PlcUtilities
+from time_utilities import TimeUtilities
 
 
 class LogicAnomaly:
@@ -53,6 +54,8 @@ class LogicAnomaly:
         entrada_plc, prediction_concat, variable, dato, setpoint, i
     ):
         if entrada_plc == 1:
+            self=TimeUtilities()
+            TimeUtilities.diferencia_tiempo(self)
             query = "SELECT TOP 4 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
             ultimo_SQL_id = SqlUtilities.get_database(query)
             if ultimo_SQL_id.iloc[0].equals(ultimo_SQL_id.iloc[3]):
@@ -97,13 +100,17 @@ class LogicAnomaly:
                 elif registro_coil_plc == 0:
                     mongos = 1
                     tipo = "Verdadero Positivo"
-                else:
+                    PlcUtilities.write_coil_plc_true(
+                        self, int(direccion_modbus_anomaly)
+                    )
+                elif registro_coil_plc == 1:
                     mongos = 0
                     tipo = "Verdadero Positivo ya reportado"
             else:
                 mongos = 0
                 tipo = "No se han dado los 3 ciclos de estabilizacion"
                 resultado = None
+                PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
         else:
             mongos = 0
             resultado = None
@@ -113,7 +120,5 @@ class LogicAnomaly:
             direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
             client = PlcUtilities.conect_plc(self)
             PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
-            registro_coil_plc = PlcUtilities.read_coil_plc(
-                self, int(direccion_modbus_anomaly)
-            )
+
         return mongos, dato, variable, setpoint, tipo, resultado

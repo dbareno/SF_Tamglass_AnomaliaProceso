@@ -2751,3 +2751,17 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 108, in send_email_tg_anomaly
     self, int(direccion_modbus_anomaly)
 UnboundLocalError: local variable 'self' referenced before assignment
+2024-05-24 14:59:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: document must be an instance of dict, bson.son.SON, bson.raw_bson.RawBSONDocument, or a type that inherits from collections.MutableMapping
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 652, in insert_one
+    common.validate_is_document_type("document", document)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\common.py", line 544, in validate_is_document_type
+    raise TypeError(
+TypeError: document must be an instance of dict, bson.son.SON, bson.raw_bson.RawBSONDocument, or a type that inherits from collections.MutableMapping
+2024-05-24 15:08:38 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'float' object is not subscriptable
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 66, in <module>
+    dato = dato[clave_dato]
+TypeError: 'float' object is not subscriptable
