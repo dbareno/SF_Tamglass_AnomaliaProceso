@@ -103,6 +103,7 @@ class LogicAnomaly:
         else:
             mongos = 0
             resultado = None
+            tipo='No hay Anomalia'
             credenciales_plc = r"data_loader/credenciales_plc.env"
             self = PlcUtilities()
             direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)

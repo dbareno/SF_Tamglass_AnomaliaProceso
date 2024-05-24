@@ -3,6 +3,7 @@ from logic_anomaly import LogicAnomaly
 from plc_utilities import PlcUtilities
 from sql_utilities import SqlUtilities
 from mongo_connector import MongoConnector, logging
+import json
 
 
 self = ExecuteModels()
@@ -50,11 +51,8 @@ if mongos == 1:
         query = "SELECT TOP 1 TIEMPO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
         time = SqlUtilities.get_database(query).iloc[0][0]
         descripcion = f"Se ha detectado una diferencia de temperatura de {resultado}°C"
-        credentials = {
-            "HOST": "192.168.2.188:27017",
-            "DATABASE": "SmartFactory",
-            "COLLECTION": "Tamglass",
-        }
+        with open("data_loader/credentials_mongos.json", "r") as file:
+            credentials = json.load(file)
         self = MongoConnector(credentials)
         for clave_variable, clave_dato, clave_setpoint in zip(
             variable.keys(), dato.keys(), setpoint.keys()

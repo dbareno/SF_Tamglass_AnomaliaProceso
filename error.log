@@ -2662,3 +2662,31 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
     return mongos, dato, variable, setpoint, tipo, resultado
 UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:50:35 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 39, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo, resultado
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:52:29 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 39, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo, resultado
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:54:22 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 39, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo, resultado
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:56:30 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 39, in <module>
+    LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 114, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo, resultado
+UnboundLocalError: local variable 'tipo' referenced before assignment
