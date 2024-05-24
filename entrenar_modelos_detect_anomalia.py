@@ -12,14 +12,19 @@ from matplotlib import colormaps
 archivo_csv = "//DATOS-AGPCOL/Mantenimiento/DatosTamglass/log1032.evn"
 datos_csv = pd.read_csv(archivo_csv, sep=",", encoding="latin1")
 
+#parametros para entrenamiento
+espesor_cristal=120
+nombre_receta="12MM GJ-PEQUEÑAS"
+zona_horno='43'
+
 # Filtro por espesor
 data = datos_csv[
-    (datos_csv["GLASS THICKNESS"] == 120)
-    & (datos_csv["OVEN RECIPE NAME"] == "12MM CHAFLAN GRANDES")
+    (datos_csv["GLASS THICKNESS"] == espesor_cristal)
+    & (datos_csv["OVEN RECIPE NAME"] == nombre_receta)
 ]
 # data = datos_csv[(datos_csv["OVEN RECIPE NAME"] == "5MM CRISTAL GRIS")]
-zona_analisis_real = "REAL TEMPERATURE ZONE 43"
-zona_analisis_setpoint = "RECIPE TEMPERATURE ZONE 43"
+zona_analisis_real = f"REAL TEMPERATURE ZONE {zona_horno}"
+zona_analisis_setpoint = f"RECIPE TEMPERATURE ZONE {zona_horno}"
 # Añadir columna de fecha completa
 data["fecha completa"] = data["Date"] + "" + data["Time"]
 
@@ -29,9 +34,14 @@ data_temperatura_real_zona = data[zona_analisis_real]
 data_temperatura_setpoint_zona = data[zona_analisis_setpoint]
 data = pd.concat([data_temperatura_real_zona, data_temperatura_setpoint_zona], axis=1)
 
+#Manipulación de cantidad de datos para cuando una zona cambia de setpoint
+#data = data[101:]
+
 # Multiplicar la cantidad de datos y concatenar cada uno para terminos de entrenamiento
 data_replicada = [data] * 1
 data_concatenada = pd.concat(data_replicada, ignore_index=True)
+
+
 
 # iniciar detección de anomalías
 s = setup(data_concatenada, session_id=123)
@@ -54,9 +64,9 @@ modelo = create_model(
     coef0=0.0,
     contamination=0.5,
     degree=3,
-    gamma="auto",
+    gamma='auto',
     kernel="rbf",
-    nu=0.9,
+    nu=0.08,
     tol=0.1,
     shrinking=False,
 )  # original
@@ -97,5 +107,5 @@ plt.show()
 
 
 # save pipeline
-save_model(modelo, "modelos_entrenados/12mm_chaflan_grande_zona_43")
+save_model(modelo, f"modelos_entrenados/12mm_gj_pequenas_zona_{zona_horno}")
 # save_model(modelo, 'modelos_entrenados/entrenamiento_prueba')

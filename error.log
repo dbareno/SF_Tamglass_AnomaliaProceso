@@ -1632,3 +1632,168 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
     result = struct.pack(">H", self.address)
 struct.error: required argument is not an integer
+2024-05-23 13:26:27 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:28:44 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:30:39 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:32:21 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:34:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:36:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:38:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:40:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:42:28 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:44:22 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:46:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:48:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:50:22 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:52:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:54:17 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:56:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 13:58:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:00:17 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:02:20 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:04:23 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:06:21 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:08:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:28:18 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:30:16 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:32:17 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 14:58:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:00:22 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:02:29 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:22:47 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:24:33 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:36:30 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:54:28 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-23 15:56:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
+    self=MongoConnector()
+TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'

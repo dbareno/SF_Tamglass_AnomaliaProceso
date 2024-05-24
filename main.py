@@ -51,7 +51,7 @@ if anomalia_mongos == 1:
         )
         time = SqlUtilities.get_database(query).iloc[0][0]
         dict = {"timestamp": time, "dato": dato, "ubicación": variable}
-        self=MongoConnector()
+        #self=MongoConnector() #en parametros añadir credenctials, revisar el mongo conneLctor para modificar inits de clases
         #MongoConnector.insert_single_document(self, dict, collection=None)
     except Exception as e:
         logging.error(

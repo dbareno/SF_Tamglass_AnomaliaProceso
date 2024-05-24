@@ -7,7 +7,7 @@ import struct
 
 class PlcUtilities:
 
-    def set_up(self, credenciales_plc):
+    def set_up(self, credenciales_plc:dict):
         self.credenciales = dotenv_values(credenciales_plc)
         self.plc_ip = self.credenciales["IP"]
         self.plc_port = self.credenciales["PUERTO"]
@@ -21,13 +21,13 @@ class PlcUtilities:
         self.client.connect()
         return self.client
 
-    def write_coil_plc_true(self, direccion_modbus_anomaly):
+    def write_coil_plc_true(self, direccion_modbus_anomaly: int):
             self.client.write_coil(direccion_modbus_anomaly, 1)
 
-    def write_coil_plc_false(self, direccion_modbus_anomaly):
+    def write_coil_plc_false(self, direccion_modbus_anomaly: int):
             self.client.write_coil(direccion_modbus_anomaly, 0)
 
-    def read_holding_registers_plc(self, direccion_modbus_anomaly):
+    def read_holding_registers_plc(self, direccion_modbus_anomaly: int):
         self.resultado1 = self.client.read_holding_registers(
             direccion_modbus_anomaly, 2
         )  # MARCAS M
@@ -38,7 +38,7 @@ class PlcUtilities:
         self.valor = self.resultado1.registers[:]
         print(self.valor)
 
-    def read_coil_plc(self, direccion_modbus_anomaly:int):
+    def read_coil_plc(self, direccion_modbus_anomaly: int):
         self.resultado = self.client.read_coils(direccion_modbus_anomaly, 1)
         self.valor_actual = self.resultado.bits[0]
         return self.valor_actual

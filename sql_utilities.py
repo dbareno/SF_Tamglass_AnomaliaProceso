@@ -10,7 +10,7 @@ import pandas as pd
 
 
 class SqlUtilities:
-    def connect_sql(credenciales):
+    def connect_sql(credenciales: dict):
         # Credeciales base de datos
         credenciales = dotenv_values(credenciales)
         # print(credenciales)
@@ -48,7 +48,7 @@ class SqlUtilities:
         connection = engine.connect()
         return conn
 
-    def get_database(query):
+    def get_database(query: str):
         credenciales = r"data_loader/datosplanta.env"
         conn = SqlUtilities.connect_sql(credenciales)
         bd = pd.read_sql(sql=query, con=conn)
