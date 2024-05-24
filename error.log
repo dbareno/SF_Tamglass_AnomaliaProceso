@@ -1797,3 +1797,868 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 54, in <module>
     self=MongoConnector()
 TypeError: MongoConnector.__init__() missing 1 required positional argument: 'credentials'
+2024-05-24 09:58:47 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'str' object has no attribute 'insert_one'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+AttributeError: 'str' object has no attribute 'insert_one'
+2024-05-24 10:02:30 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'str' object has no attribute 'insert_one'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+AttributeError: 'str' object has no attribute 'insert_one'
+2024-05-24 10:03:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:04:33 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:04:35 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:06:28 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:07:25 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:08:34 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:09:13 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:09:37 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:10:31 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:12:05 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:12:37 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:14:23 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 672.0, of type: <class 'numpy.float32'>
+2024-05-24 10:14:52 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:16:25 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:18:19 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:19:11 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:20:22 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:24:23 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:28:07 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:30:31 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'Horno Tamglass zona 37'
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 58, in <module>
+    dato = dato[clave_dato]
+KeyError: 'Horno Tamglass zona 37'
+2024-05-24 10:31:36 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+2024-05-24 10:32:35 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+2024-05-24 10:32:49 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+2024-05-24 10:34:22 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+2024-05-24 10:35:14 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+2024-05-24 10:36:26 [ERROR]: Se ha detectado el siguiente problema en MongoDB: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\mongo_connector.py", line 35, in insert_single_document
+    collection.insert_one(post)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 658, in insert_one
+    self._insert_one(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 598, in _insert_one
+    self.__database.client._retryable_write(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1569, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1455, in _retry_with_session
+    return self._retry_internal(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\_csot.py", line 108, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 1501, in _retry_internal
+    ).run()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2347, in run
+    return self._read() if self._is_read else self._write()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\mongo_client.py", line 2464, in _write
+    return self._func(self._session, conn, self._retryable)  # type: ignore
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\collection.py", line 586, in _insert_command
+    result = conn.command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\helpers.py", line 327, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 1013, in command
+    self._raise_connection_failure(error)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\pool.py", line 985, in command
+    return command(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\network.py", line 152, in command
+    request_id, msg, size, max_doc_size = message._op_msg(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymongo\message.py", line 758, in _op_msg
+    return _op_msg_uncompressed(flags, command, identifier, docs, opts)
+bson.errors.InvalidDocument: cannot encode object: 673.0, of type: <class 'numpy.float32'>
+2024-05-24 10:44:21 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'setpoint' is not defined
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 57, in <module>
+    for clave_variable, clave_dato, clave_setpoint in zip(variable.keys(), dato.keys(), setpoint.keys()):
+NameError: name 'setpoint' is not defined
+2024-05-24 10:44:35 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'setpoint' is not defined
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 57, in <module>
+    for clave_variable, clave_dato, clave_setpoint in zip(variable.keys(), dato.keys(), setpoint.keys()):
+NameError: name 'setpoint' is not defined
+2024-05-24 10:54:30 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 105, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 10:55:40 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia = LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 105, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 10:56:22 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 105, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 10:57:14 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia = LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 105, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 10:58:05 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia = LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 10:58:22 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 10:58:31 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo_anomalia' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo_anomalia
+UnboundLocalError: local variable 'tipo_anomalia' referenced before assignment
+2024-05-24 11:00:32 [ERROR]: Se ha detectado el siguiente problema en MongoDB: name 'tipo_anomalia' is not defined
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 63, in <module>
+    dict = {'Inicio de ciclo': time, 'Ubicación': variable, 'Temperatura real': dato, 'Temperatura SetPoint': setpoint, 'Descripción': descripcion, 'Tipo': tipo_anomalia}
+NameError: name 'tipo_anomalia' is not defined
+2024-05-24 11:01:47 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:02:08 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:02:38 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:04:27 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado, tipo = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:06:20 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:06:32 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:06:43 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'float' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 56, in <module>
+    dato = dato[clave_dato]
+TypeError: 'float' object is not subscriptable
+2024-05-24 11:08:23 [ERROR]: Se ha detectado el siguiente problema en MongoDB: 'float' object is not subscriptable
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 56, in <module>
+    dato = dato[clave_dato]
+TypeError: 'float' object is not subscriptable
+2024-05-24 11:08:53 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 106, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:10:26 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:11:23 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado = LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:12:22 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    anomalia_mongos, dato, variable, setpoint, resultado = LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:14:57 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint, resultado= LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return anomalia_mongos, dato, variable, setpoint, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:16:00 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint, resultado= LogicAnomaly.send_email_tg_anomaly(
+  File "c:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:16:39 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:19:22 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\AppData\Local\Temp\ipykernel_16824\3969425236.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:19:59 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\AppData\Local\Temp\ipykernel_16824\3969425236.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:20:05 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\AppData\Local\Temp\ipykernel_16824\3969425236.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:20:24 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:21:00 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\AppData\Local\Temp\ipykernel_16824\3969425236.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:22:20 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'tipo' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo
+UnboundLocalError: local variable 'tipo' referenced before assignment
+2024-05-24 11:23:50 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "c:\users\dibareno\documents\github\tamglass-control-anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo, resultado= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment
+2024-05-24 11:24:24 [ERROR]: Se ha detectado el siguiente problema en send_email_tg_anomaly: local variable 'resultado' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 37, in <module>
+    mongos, dato, variable, setpoint, tipo, resultado= LogicAnomaly.send_email_tg_anomaly(
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\logic_anomaly.py", line 112, in send_email_tg_anomaly
+    return mongos, dato, variable, setpoint, tipo, resultado
+UnboundLocalError: local variable 'resultado' referenced before assignment

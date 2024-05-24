@@ -17,9 +17,9 @@ entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
 #     client = PlcUtilities.conect_plc(self)
 #     if entrada_plc == 1:
 #         PlcUtilities.write_coil_plc_false(self, direccion_modbus_anomaly)
-#     else: 
+#     else:
 #         PlcUtilities.write_coil_plc_true(self, direccion_modbus_anomaly)
-    
+
 #     registro_coil_plc = PlcUtilities.read_coil_plc(self, direccion_modbus_anomaly)
 #     print(
 #         f"El registro de la direccion modbus: {direccion_modbus_anomaly} es {registro_coil_plc} (true es no anomalia, false es anomalia)"
@@ -34,8 +34,10 @@ entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
 # Enviar Seguimiento falsos Positivos
 
 try:
-    anomalia_mongos, dato, variable = LogicAnomaly.send_email_tg_anomaly(
-        entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
+    mongos, dato, variable, setpoint, tipo, resultado = (
+        LogicAnomaly.send_email_tg_anomaly(
+            entrada_plc, prediction_concat, variable={}, dato={}, setpoint={}, i=0
+        )
     )
 except Exception as e:
     logging.error(
@@ -43,21 +45,39 @@ except Exception as e:
         exc_info=True,
     )
 
-
-if anomalia_mongos == 1:
+if mongos == 1:
     try:
-        query = (
-            "SELECT TOP 4 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
-        )
+        query = "SELECT TOP 1 TIEMPO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
         time = SqlUtilities.get_database(query).iloc[0][0]
-        dict = {"timestamp": time, "dato": dato, "ubicación": variable}
-        #self=MongoConnector() #en parametros añadir credenctials, revisar el mongo conneLctor para modificar inits de clases
-        #MongoConnector.insert_single_document(self, dict, collection=None)
+        descripcion = f"Se ha detectado una diferencia de temperatura de {resultado}°C"
+        credentials = {
+            "HOST": "192.168.2.188:27017",
+            "DATABASE": "SmartFactory",
+            "COLLECTION": "Tamglass",
+        }
+        self = MongoConnector(credentials)
+        for clave_variable, clave_dato, clave_setpoint in zip(
+            variable.keys(), dato.keys(), setpoint.keys()
+        ):
+            dato = dato[clave_dato]
+            dato = dato.item()
+            setpoint = setpoint[clave_setpoint]
+            setpoint = setpoint.item()
+            variable = variable[clave_variable]
+            print(dato)
+            print(variable)
+            dict = {
+                "Inicio de ciclo": time,
+                "Ubicación": variable,
+                "Temperatura real": dato,
+                "Temperatura SetPoint": setpoint,
+                "Tipo": tipo,
+                "Descripción": descripcion,
+            }
+            MongoConnector.insert_single_document(self, dict)
     except Exception as e:
         logging.error(
             f"Se ha detectado el siguiente problema en MongoDB: {e}", exc_info=True
         )
 else:
-    print("Funcionamiento normal")
-
-
+    print(tipo)

@@ -77,6 +77,5 @@ class ExecuteModels:
                 self.prediction_concat,
             )
         self.entrada_plc = LogicAnomaly.salida_anomalia(self.prediction_concat)
-        print(f"la salida digital para la anomalia es {self.entrada_plc}")
-
+        
         return self.entrada_plc, self.prediction_concat
