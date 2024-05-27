@@ -82,6 +82,7 @@ if mongos == 1:
                 "Temperatura SetPoint": setpoint_mongos,
                 "Tipo": tipo_mongos,
                 "Descripción": descripcion,
+                'Nombre Receta':receta_actual
             }
             MongoConnector.insert_single_document(self, dict)
     except Exception as e:

@@ -15,7 +15,7 @@ datos_csv = pd.read_csv(archivo_csv, sep=",", encoding="latin1")
 #parametros para entrenamiento
 espesor_cristal=120
 nombre_receta="12MM GJ-PEQUEÑAS"
-zona_horno='43'
+zona_horno='37'
 
 # Filtro por espesor
 data = datos_csv[
