@@ -13,8 +13,8 @@ archivo_csv = "//DATOS-AGPCOL/Mantenimiento/DatosTamglass/log1032.evn"
 datos_csv = pd.read_csv(archivo_csv, sep=",", encoding="latin1")
 
 #parametros para entrenamiento
-espesor_cristal=120
-nombre_receta="12MM GJ-PEQUEÑAS"
+espesor_cristal=80
+nombre_receta="8MM GLASSJET"
 zona_horno='37'
 
 # Filtro por espesor
@@ -66,7 +66,7 @@ modelo = create_model(
     degree=3,
     gamma='auto',
     kernel="rbf",
-    nu=0.08,
+    nu=0.9,
     tol=0.1,
     shrinking=False,
 )  # original
@@ -107,5 +107,5 @@ plt.show()
 
 
 # save pipeline
-save_model(modelo, f"modelos_entrenados/12mm_gj_pequenas_zona_{zona_horno}")
+#save_model(modelo, f"modelos_entrenados/12mm_gj_pequenas_zona_{zona_horno}")
 # save_model(modelo, 'modelos_entrenados/entrenamiento_prueba')
