@@ -1,8 +1,9 @@
 from pycaret.anomaly import *
 import pandas as pd
-from sql_utilities import SqlUtilities
-from send_email import SendEmail
-from plc_utilities import PlcUtilities
+from utilities.sql_utilities import SqlUtilities
+from utilities.send_email import SendEmail
+from utilities.plc_utilities import PlcUtilities
+from utilities.time_utilities import TimeUtilities
 
 
 class LogicAnomaly:
@@ -53,10 +54,12 @@ class LogicAnomaly:
         entrada_plc, prediction_concat, variable, dato, setpoint, i
     ):
         if entrada_plc == 1:
+            mongos=1
+            self=TimeUtilities()
+            TimeUtilities.diferencia_tiempo(self)
             query = "SELECT TOP 4 DATO FROM Hornos_Tamglass_Nombre_Receta ORDER BY TIEMPO DESC"
             ultimo_SQL_id = SqlUtilities.get_database(query)
             if ultimo_SQL_id.iloc[0].equals(ultimo_SQL_id.iloc[3]):
-                anomalia_mongos = 1
                 for i in prediction_concat.index:
                     if prediction_concat.iloc[i][3] == 1:
                         variable[f"Horno Tamglass zona {36+i}"] = (
@@ -81,29 +84,46 @@ class LogicAnomaly:
                 self = PlcUtilities()
                 direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
                 client = PlcUtilities.conect_plc(self)
-                registro_coil_plc = PlcUtilities.read_coil_plc(self, int(direccion_modbus_anomaly))
+                registro_coil_plc = PlcUtilities.read_coil_plc(
+                    self, int(direccion_modbus_anomaly)
+                )
 
-                if any(valor < 5 for valor in resultado) and registro_coil_plc==0:
-                    PlcUtilities.write_coil_plc_true(self, int(direccion_modbus_anomaly))
+                if any(valor < 5 for valor in resultado) and registro_coil_plc == 0:
+                    mongos = 1
+                    tipo = "Falso Positivo"
+                    PlcUtilities.write_coil_plc_true(
+                        self, int(direccion_modbus_anomaly)
+                    )
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
-                    print("Falso Positivo")
-                    print(
-                        f"la diferencia entre la temperatura real y setpoint es de {resultado}°C"
+                elif (valor < 5 for valor in resultado) and registro_coil_plc == 1:
+                    mongos = 0
+                    tipo = "Anomalia ya reportada"
+                elif registro_coil_plc == 0:
+                    mongos = 1
+                    tipo = "Verdadero Positivo"
+                    PlcUtilities.write_coil_plc_true(
+                        self, int(direccion_modbus_anomaly)
                     )
-                else:
-                    print("Verdadero positivo")
-                    print(
-                        f"la diferencia entre la temperatura real y setpoint es de {resultado}°C"
-                    )
+                elif registro_coil_plc == 1:
+                    mongos = 0
+                    tipo = "Verdadero Positivo ya reportado"
             else:
-                anomalia_mongos = 0
-                print("No se han dado los 3 ciclos de estabilización")
+                mongos = 0
+                tipo = "No se han dado los 3 ciclos de estabilizacion"
+                resultado = None
+                credenciales_plc = r"data_loader/credenciales_plc.env"
+                self = PlcUtilities()
+                direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+                client = PlcUtilities.conect_plc(self)
+                PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
         else:
-            anomalia_mongos = 0
+            mongos = 0
+            resultado = None
+            tipo = "No hay Anomalia"
             credenciales_plc = r"data_loader/credenciales_plc.env"
             self = PlcUtilities()
             direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
             client = PlcUtilities.conect_plc(self)
-            PlcUtilities.write_coil_plc_false(self,int(direccion_modbus_anomaly))
-            registro_coil_plc = PlcUtilities.read_coil_plc(self, int(direccion_modbus_anomaly))
-        return anomalia_mongos, dato, variable
+            PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+
+        return mongos, dato, variable, setpoint, tipo, resultado
