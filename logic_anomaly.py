@@ -96,9 +96,12 @@ class LogicAnomaly:
                     PlcUtilities.write_coil_plc_true(
                         self, int(direccion_modbus_anomaly)
                     )
+<<<<<<< HEAD
                     PlcUtilities.write_coil_plc_true(
                         self, int(direccion_modbus_testigo)
                     )
+=======
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
                 elif (valor < 5 for valor in resultado) and registro_coil_plc == 1:
                     mongos = 0
@@ -108,9 +111,12 @@ class LogicAnomaly:
                     tipo = "Verdadero Positivo"
                     PlcUtilities.write_coil_plc_true(
                         self, int(direccion_modbus_anomaly)
+<<<<<<< HEAD
                     )
                     PlcUtilities.write_coil_plc_false(
                         self, int(direccion_modbus_testigo)
+=======
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
                     )
                 elif registro_coil_plc == 1:
                     mongos = 0
@@ -120,10 +126,15 @@ class LogicAnomaly:
                 tipo = "No se han dado los 3 ciclos de estabilizacion"
                 resultado = None
                 credenciales_plc = r"data_loader/credenciales_plc.env"
+<<<<<<< HEAD
                 credenciales_testigo = r"data_loader/credenciales_testigo.env"
                 self = PlcUtilities()
                 direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
                 direccion_modbus_testigo= PlcUtilities.set_up(self, credenciales_testigo)
+=======
+                self = PlcUtilities()
+                direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
                 client = PlcUtilities.conect_plc(self)
                 PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
         else:
@@ -137,6 +148,9 @@ class LogicAnomaly:
             direccion_modbus_testigo= PlcUtilities.set_up(self, credenciales_testigo)
             client = PlcUtilities.conect_plc(self)
             PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+<<<<<<< HEAD
             PlcUtilities.write_coil_plc_true(self, int(direccion_modbus_testigo))
+=======
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
 
         return mongos, dato, variable, setpoint, tipo, resultado

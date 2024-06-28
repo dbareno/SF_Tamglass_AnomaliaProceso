@@ -16,6 +16,7 @@ self = ExecuteModels()
 ExecuteModels.set_up(self)
 entrada_plc, prediction_concat = ExecuteModels.execute_model(self)
 
+<<<<<<< HEAD
  # Modificar registro PLC
 try:
      credenciales_plc = r"data_loader/credenciales_testigo.env"
@@ -36,6 +37,28 @@ except Exception as e:
          f"Se ha detectado el siguiente problema en la escritura del registro en PLC: {e}",
          exc_info=True,
      )
+=======
+# # Modificar registro PLC
+# try:
+#     credenciales_plc = r"data_loader/credenciales_plc.env"
+#     self = PlcUtilities()
+#     direccion_modbus_anomaly = int(PlcUtilities.set_up(self, credenciales_plc))
+#     client = PlcUtilities.conect_plc(self)
+#     if entrada_plc == 1:
+#         PlcUtilities.write_coil_plc_false(self, direccion_modbus_anomaly)
+#     else:
+#         PlcUtilities.write_coil_plc_true(self, direccion_modbus_anomaly)
+
+#     registro_coil_plc = PlcUtilities.read_coil_plc(self, direccion_modbus_anomaly)
+#     print(
+#         f"El registro de la direccion modbus: {direccion_modbus_anomaly} es {registro_coil_plc} (true es no anomalia, false es anomalia)"
+#     )
+# except Exception as e:
+#     logging.error(
+#         f"Se ha detectado el siguiente problema en la escritura del registro en PLC: {e}",
+#         exc_info=True,
+#     )
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
 
 
 # Enviar Seguimiento falsos Positivos

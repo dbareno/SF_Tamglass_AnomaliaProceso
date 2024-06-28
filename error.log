@@ -2988,6 +2988,7 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 28, in write_coil_plc_false
     self.client.write_coil(direccion_modbus_anomaly, 0)
 AttributeError: 'PlcUtilities' object has no attribute 'client'
+<<<<<<< HEAD
 2024-06-07 11:50:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
 Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
@@ -3026,3 +3027,5 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
     result = struct.pack(">H", self.address)
 struct.error: required argument is not an integer
+=======
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
