@@ -81,8 +81,10 @@ class LogicAnomaly:
                     abs(v1 - v2) for v1, v2 in zip(valores_dato, valores_setpoint)
                 ]
                 credenciales_plc = r"data_loader/credenciales_plc.env"
+                credenciales_testigo = r"data_loader/credenciales_testigo.env"
                 self = PlcUtilities()
                 direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+                direccion_modbus_testigo= PlcUtilities.set_up(self, credenciales_testigo)
                 client = PlcUtilities.conect_plc(self)
                 registro_coil_plc = PlcUtilities.read_coil_plc(
                     self, int(direccion_modbus_anomaly)
@@ -94,6 +96,9 @@ class LogicAnomaly:
                     PlcUtilities.write_coil_plc_true(
                         self, int(direccion_modbus_anomaly)
                     )
+                    PlcUtilities.write_coil_plc_true(
+                        self, int(direccion_modbus_testigo)
+                    )
                     SendEmail.enviar_mail(variable, dato, tiempo, receta, setpoint)
                 elif (valor < 5 for valor in resultado) and registro_coil_plc == 1:
                     mongos = 0
@@ -104,6 +109,9 @@ class LogicAnomaly:
                     PlcUtilities.write_coil_plc_true(
                         self, int(direccion_modbus_anomaly)
                     )
+                    PlcUtilities.write_coil_plc_false(
+                        self, int(direccion_modbus_testigo)
+                    )
                 elif registro_coil_plc == 1:
                     mongos = 0
                     tipo = "Verdadero Positivo ya reportado"
@@ -112,8 +120,10 @@ class LogicAnomaly:
                 tipo = "No se han dado los 3 ciclos de estabilizacion"
                 resultado = None
                 credenciales_plc = r"data_loader/credenciales_plc.env"
+                credenciales_testigo = r"data_loader/credenciales_testigo.env"
                 self = PlcUtilities()
                 direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+                direccion_modbus_testigo= PlcUtilities.set_up(self, credenciales_testigo)
                 client = PlcUtilities.conect_plc(self)
                 PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
         else:
@@ -121,9 +131,12 @@ class LogicAnomaly:
             resultado = None
             tipo = "No hay Anomalia"
             credenciales_plc = r"data_loader/credenciales_plc.env"
+            credenciales_testigo = r"data_loader/credenciales_testigo.env"
             self = PlcUtilities()
             direccion_modbus_anomaly = PlcUtilities.set_up(self, credenciales_plc)
+            direccion_modbus_testigo= PlcUtilities.set_up(self, credenciales_testigo)
             client = PlcUtilities.conect_plc(self)
             PlcUtilities.write_coil_plc_false(self, int(direccion_modbus_anomaly))
+            PlcUtilities.write_coil_plc_true(self, int(direccion_modbus_testigo))
 
         return mongos, dato, variable, setpoint, tipo, resultado
