@@ -2988,3 +2988,44 @@ Traceback (most recent call last):
   File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 28, in write_coil_plc_false
     self.client.write_coil(direccion_modbus_anomaly, 0)
 AttributeError: 'PlcUtilities' object has no attribute 'client'
+<<<<<<< HEAD
+2024-06-07 11:50:18 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 27, in <module>
+    PlcUtilities.write_coil_plc_false(self, direccion_modbus_anomaly)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 28, in write_coil_plc_false
+    self.client.write_coil(direccion_modbus_anomaly, 0)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+2024-06-07 11:52:14 [ERROR]: Se ha detectado el siguiente problema en la escritura del registro en PLC: required argument is not an integer
+Traceback (most recent call last):
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\main.py", line 28, in <module>
+    PlcUtilities.write_coil_plc_true(self, direccion_modbus_anomaly)
+  File "C:\Users\dibareno\Documents\GitHub\Tamglass-Control-Anomalia-de-procesos\utilities\plc_utilities.py", line 25, in write_coil_plc_true
+    self.client.write_coil(direccion_modbus_anomaly, 1)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\mixin.py", line 135, in write_coil
+    return self.execute(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\client\base.py", line 396, in execute
+    return self.transaction.execute(request)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 180, in execute
+    response, last_exception = self._transact(
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\transaction.py", line 296, in _transact
+    packet = self.client.framer.buildPacket(packet)
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\framer\socket_framer.py", line 127, in buildPacket
+    data = message.function_code.to_bytes(1, 'big') + message.encode()
+  File "C:\Users\dibareno\AppData\Local\anaconda3\envs\Tamglass\lib\site-packages\pymodbus\bit_write_message.py", line 67, in encode
+    result = struct.pack(">H", self.address)
+struct.error: required argument is not an integer
+=======
+>>>>>>> 77d18b1cd265813e1dce6205de3ca8c629b9f9e6
