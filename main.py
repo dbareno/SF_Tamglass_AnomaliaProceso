@@ -89,5 +89,14 @@ if mongos == 1:
         logging.error(
             f"Se ha detectado el siguiente problema en MongoDB: {e}", exc_info=True
         )
-else:
-    print(tipo)
+        db = MongoConnector.get_database(self, "SmartFactory")
+        collection = MongoConnector.get_collection(self, "AlertasTamglass", db)
+        doc_filter = {"Tipo" : "Verdadero Positivo"}
+        last_document = MongoConnector.get_last_document(self, doc_filter)
+        last_sql = SqlUtilities.get_database("SELECT TOP 1 _id FROM SF_Alertas_Temperatur>_Tamglass ORDER BY Inicio del ciclo DESC")
+        if last_document["_id"] == last_sql["_id"]:
+            print("No hay nuevo id")
+        else: 
+            SqlUtilities.get_database("""f"I N S E R T INTO SF_ALERTAS_TEMPERATURA_TAMGLASS (Inicio del ciclo, Ubicación, Temperatura real, Temperatura SetPoint, Descripción, Nombre Receta) VALUES ({time_mongos}, {variable_mongos},
+                                      {dato_mongos}, {setpoint_mongos}. {tipo_mongos}. {descripcion}, {receta_actual})"""
+                                      )
