@@ -19,17 +19,17 @@ class MongoConnector:
         return self.client[db_name]
 
     def get_collection(self, collection_name: str, db: database = None):
-        if not db:
+        if db is None:
             db = self.db
         return db[collection_name]
 
     def get_document(self, doc_filter: dict, collection: collection = None):
-        if not collection:
+        if collection is None:
             collection = self.coll
         return collection.find_one(doc_filter)
 
     def insert_single_document(self, post: dict, collection: collection = None):
-        if not collection:
+        if collection is None:
             collection = self.coll
         try:
             collection.insert_one(post)
